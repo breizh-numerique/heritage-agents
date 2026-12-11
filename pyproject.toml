@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heritage-agents"
+dynamic = ["version"]
+description = "Local-first AI agents for heritage archives"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "openai",
+    "python-dotenv",
+]
+
+[project.urls]
+Repository = "https://github.com/breizh-numerique/heritage-agents"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.dynamic]
+version = { attr = "heritage_agents.__version__" }
