@@ -1,3 +1,5 @@
+"""Configure clients for OpenAI-compatible language model endpoints."""
+
 import os
 
 from dotenv import load_dotenv
@@ -5,6 +7,17 @@ from openai import OpenAI
 
 
 def make_client() -> tuple[OpenAI, str]:
+    """Create a client and return it with the configured model name.
+
+    Load environment variables from a .env file, then read LLM_API_KEY,
+    LLM_BASE_URL, and LLM_MODEL from the environment.
+
+    Returns:
+        A tuple containing the OpenAI client and model name.
+
+    Raises:
+        ValueError: If any required environment variable is missing or empty.
+    """
     load_dotenv()
     api_key = os.getenv("LLM_API_KEY")
     base_url = os.getenv("LLM_BASE_URL")
