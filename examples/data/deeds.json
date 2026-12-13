@@ -1,0 +1,162 @@
+[
+  {
+    "year": 1602,
+    "kind": "aveu",
+    "parish": "Brumelande-la-Fictive",
+    "place": "Fontaine-aux-Brumes",
+    "parties": "Pierre Dorval",
+    "text": "Pierre Dorval déclare tenir une maison près de la Fontaine-aux-Brumes. Il possède aussi un petit jardin clos de pierres. Il doit chaque an une mesure de seigle au seigneur. La déclaration est faite devant deux témoins."
+  },
+  {
+    "year": 1610,
+    "kind": "bail",
+    "parish": "Rochebrume-la-Fictive",
+    "place": "Clos-des-Ajoncs",
+    "parties": "Mathurin Valec et Jeanne Merrin",
+    "text": "Mathurin Valec baille à Jeanne Merrin le Clos-des-Ajoncs pour neuf ans. Elle pourra semer le champ et garder le fruit des pommiers. Elle paiera chaque année deux écus au jour de la Saint-Michel. Les parties promettent de garder cet accord."
+  },
+  {
+    "year": 1618,
+    "kind": "vente",
+    "parish": "Valdorme-la-Fictive",
+    "place": "Moulin-des-Nuées",
+    "parties": "Yves Merrin et Alain Dorval",
+    "text": "Yves Merrin vend à Alain Dorval un pré proche du Moulin-des-Nuées. Le pré touche le ruisseau et le vieux chemin. Le prix est de dix écus, payés devant nous. Le vendeur promet de garantir la terre à l'acheteur."
+  },
+  {
+    "year": 1626,
+    "kind": "partage",
+    "parish": "Brumelande-la-Fictive",
+    "place": "Fontaine-aux-Brumes",
+    "parties": "Marie Dorval et Jean Dorval",
+    "text": "Marie et Jean Dorval partagent les biens de leur père Pierre. Marie reçoit la maison de la Fontaine-aux-Brumes. Jean prend le jardin et verse une somme à sa sœur. Tous deux gardent le droit de puiser à la fontaine."
+  },
+  {
+    "year": 1634,
+    "kind": "bail",
+    "parish": "Valdorme-la-Fictive",
+    "place": "Moulin-des-Nuées",
+    "parties": "Alain Dorval et Jeanne Merrin",
+    "text": "Alain Dorval donne à ferme son pré du Moulin-des-Nuées à Jeanne Merrin. Elle y mènera ses bêtes après la récolte du foin. Le bail durera six ans à compter de ce jour. La rente sera payée en argent à Noël."
+  },
+  {
+    "year": 1642,
+    "kind": "aveu",
+    "parish": "Rochebrume-la-Fictive",
+    "place": "Clos-des-Ajoncs",
+    "parties": "Mathurin Valec",
+    "text": "Mathurin Valec reconnaît tenir le Clos-des-Ajoncs sous la seigneurie. Le champ est borné par une haie et un chemin creux. Jeanne Merrin le cultive en vertu de son bail. Mathurin doit un chapon chaque année."
+  },
+  {
+    "year": 1651,
+    "kind": "vente",
+    "parish": "Brumelande-la-Fictive",
+    "place": "Fontaine-aux-Brumes",
+    "parties": "Jean Dorval et Anne Valec",
+    "text": "Jean Dorval vend son jardin de la Fontaine-aux-Brumes à Anne Valec. La maison voisine demeure à Marie Dorval. Anne paie douze livres pour le jardin et ses arbres. Le passage vers la fontaine reste commun aux voisins."
+  },
+  {
+    "year": 1659,
+    "kind": "partage",
+    "parish": "Rochebrume-la-Fictive",
+    "place": "Clos-des-Ajoncs",
+    "parties": "Anne Valec et Guillaume Valec",
+    "text": "Anne et Guillaume Valec partagent les biens de leur père Mathurin. Guillaume reçoit le Clos-des-Ajoncs avec sa haie. Anne reçoit une somme d'argent en compensation. Les deux héritiers se déclarent satisfaits du partage."
+  },
+  {
+    "year": 1667,
+    "kind": "bail",
+    "parish": "Rochebrume-la-Fictive",
+    "place": "Clos-des-Ajoncs",
+    "parties": "Guillaume Valec et Pierre Merrin",
+    "text": "Guillaume Valec loue le Clos-des-Ajoncs à Pierre Merrin. Le preneur entre en jouissance après la prochaine récolte. Il devra entretenir la haie et le fossé. Le bail est conclu pour neuf années."
+  },
+  {
+    "year": 1675,
+    "kind": "vente",
+    "parish": "Valdorme-la-Fictive",
+    "place": "Moulin-des-Nuées",
+    "parties": "Marie Dorval et Pierre Merrin",
+    "text": "Marie Dorval vend à Pierre Merrin une part du pré du Moulin-des-Nuées. Cette part lui vient de son oncle Alain. Pierre paie le prix convenu en pièces d'argent. Les bornes seront reconnues par les voisins."
+  },
+  {
+    "year": 1683,
+    "kind": "aveu",
+    "parish": "Brumelande-la-Fictive",
+    "place": "Fontaine-aux-Brumes",
+    "parties": "Anne Valec",
+    "text": "Anne Valec déclare son jardin de la Fontaine-aux-Brumes. Elle le tient depuis la vente faite par Jean Dorval. Le jardin comprend trois pommiers et un puits. Elle reconnaît devoir une petite rente annuelle."
+  },
+  {
+    "year": 1692,
+    "kind": "partage",
+    "parish": "Valdorme-la-Fictive",
+    "place": "Moulin-des-Nuées",
+    "parties": "Pierre Merrin et Catherine Merrin",
+    "text": "Pierre et Catherine Merrin partagent les terres de leur mère Jeanne. Catherine reçoit le droit de pâture près du Moulin-des-Nuées. Pierre conserve la part de pré qu'il avait achetée. Chacun pourra passer par le chemin du moulin."
+  },
+  {
+    "year": 1701,
+    "kind": "bail",
+    "parish": "Brumelande-la-Fictive",
+    "place": "Fontaine-aux-Brumes",
+    "parties": "Anne Valec et Marguerite Dorval",
+    "text": "Anne Valec baille son jardin de la Fontaine-aux-Brumes à Marguerite Dorval. Marguerite pourra cueillir les pommes et cultiver les légumes. Elle devra réparer la clôture avant l'hiver. Le bail est fait pour trois ans."
+  },
+  {
+    "year": 1710,
+    "kind": "vente",
+    "parish": "Rochebrume-la-Fictive",
+    "place": "Clos-des-Ajoncs",
+    "parties": "Guillaume Valec et Catherine Merrin",
+    "text": "Guillaume Valec vend le Clos-des-Ajoncs à Catherine Merrin. Le champ est vendu avec ses arbres et ses fossés. Catherine verse vingt livres au vendeur. Le droit de passage des voisins demeure réservé."
+  },
+  {
+    "year": 1719,
+    "kind": "aveu",
+    "parish": "Valdorme-la-Fictive",
+    "place": "Moulin-des-Nuées",
+    "parties": "Catherine Merrin",
+    "text": "Catherine Merrin reconnaît son droit de pâture au Moulin-des-Nuées. Elle y mène ses bêtes par le chemin commun. Le pré voisin appartient à son frère Pierre. Elle promet de payer les redevances dues pour son droit."
+  },
+  {
+    "year": 1728,
+    "kind": "partage",
+    "parish": "Brumelande-la-Fictive",
+    "place": "Fontaine-aux-Brumes",
+    "parties": "Marguerite Dorval et François Dorval",
+    "text": "Marguerite et François Dorval partagent une maison de famille. La maison se trouve auprès de la Fontaine-aux-Brumes. Marguerite reçoit la chambre et François reçoit l'étable. Ils conviennent de réparer ensemble la toiture."
+  },
+  {
+    "year": 1737,
+    "kind": "bail",
+    "parish": "Rochebrume-la-Fictive",
+    "place": "Clos-des-Ajoncs",
+    "parties": "Catherine Merrin et François Dorval",
+    "text": "Catherine Merrin donne le Clos-des-Ajoncs à ferme à François Dorval. Il pourra labourer le champ durant six ans. Il rendra chaque année une mesure de froment. Les arbres du clos resteront à la propriétaire."
+  },
+  {
+    "year": 1748,
+    "kind": "vente",
+    "parish": "Valdorme-la-Fictive",
+    "place": "Moulin-des-Nuées",
+    "parties": "François Merrin et Louise Valec",
+    "text": "François Merrin vend à Louise Valec un pré au Moulin-des-Nuées. Il déclare le tenir de son père Pierre. Louise paie trente livres devant les témoins. Le chemin du moulin reste ouvert aux autres habitants."
+  },
+  {
+    "year": 1762,
+    "kind": "partage",
+    "parish": "Rochebrume-la-Fictive",
+    "place": "Clos-des-Ajoncs",
+    "parties": "Louise Valec et Marie Merrin",
+    "text": "Louise Valec et Marie Merrin partagent des biens reçus de Catherine Merrin. Marie prend le Clos-des-Ajoncs avec ses fossés. Louise reçoit une somme et garde son pré du Moulin-des-Nuées. Les héritières signent en présence de leurs voisins."
+  },
+  {
+    "year": 1789,
+    "kind": "bail",
+    "parish": "Brumelande-la-Fictive",
+    "place": "Fontaine-aux-Brumes",
+    "parties": "Marie Merrin et Jean Valec",
+    "text": "Marie Merrin loue à Jean Valec un jardin près de la Fontaine-aux-Brumes. Elle le tient de sa tante Marguerite Dorval. Jean entretiendra le puits et la clôture. Il paiera la rente après chaque récolte pendant trois ans."
+  }
+]
