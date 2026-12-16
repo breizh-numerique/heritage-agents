@@ -1,10 +1,9 @@
+import json
+import sqlite3
+from pathlib import Path
 from time import perf_counter
 
-import sqlite3
-import json
-
 from heritage_agents.config import make_client
-from pathlib import Path
 
 DB = Path(__file__).parent / "data" / "demo.db"
 
@@ -13,16 +12,16 @@ tools = [
         "type": "function",
         "function": {
             "name": "chercher",
-            "description": "Cherche des actes dans la base de données. C'est du FTS5 :\
-                les mots composés ou à tirets vont entre guillemets doubles ;\
-                on peut cibler une colonne de l'index avec place:, parties: ou text:, et seulement celles-là ;\
-                paroisse, type d'acte et années passent par leurs paramètres, pas par query.            ",
+            "description": "Cherche des actes dans la base de données. C'est du FTS5 : "
+            "les mots composés ou à tirets vont entre guillemets doubles ; "
+            "on peut cibler une colonne de l'index avec place:, parties: ou text:, et seulement celles-là ; "
+            "paroisse, type d'acte et années passent par leurs paramètres, pas par query.",
             "parameters": {
                 "type": "object",
                 "properties": {
                     "query": {
                         "type": "string",
-                        "description": "La requête de recherche dans la base de données qui contient les colonnes : year, kind, parish,place, parties,text",
+                        "description": "La requête de recherche dans la base de données; mots-clés FTS5 sur text, parties et place",
                     },
                     "parish": {"type": "string"},
                     "kind": {"type": "string"},
@@ -92,10 +91,10 @@ def call_model_with_tools(client, model, messages, tools):
                     try:
                         result = chercher(**args)
                         content = {"chercher": result}
-                    except Exception as e:
+                    except (sqlite3.Error, TypeError) as e:
                         result = str(e)
                         content = {"error in chercher": result}
-                except Exception as e:
+                except json.JSONDecodeError as e:
                     print(f"Erreur lors du parsing des arguments : {e}")
                     result = str(e)
                     content = {"error in args parsing": result}
@@ -124,6 +123,19 @@ def call_model_with_tools(client, model, messages, tools):
             tool_choice="auto",
         )
         messages.append(response.choices[0].message)
+    else:
+        print(f"Nombre maximal de tours atteint ({MAX_TURNS})")
+        for tool_call in response.choices[0].message.tool_calls or []:
+            messages.append({"role": "tool", "tool_call_id": tool_call.id,
+                     "content": json.dumps({"error": "budget d'appels épuisé"})})
+        messages.append({"role": "user", "content": "Nombre maximal d'appels atteint : réponds maintenant avec les informations déjà obtenues"})
+        response = client.chat.completions.create(
+            model=model,
+            messages=messages,
+            tools=tools,
+            tool_choice="none",
+        )
+        
 
     duree = perf_counter() - debut
 
